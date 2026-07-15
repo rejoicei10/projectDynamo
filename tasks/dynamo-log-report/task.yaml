@@ -1,0 +1,18 @@
+name: dynamo/log-report
+
+description: Parse an Apache-style access log into a small JSON summary report.
+
+instruction: ../../instruction.md
+
+difficulty: easy
+
+timeout_sec: 120
+
+artifacts:
+  - /app/report.json
+
+environment:
+  dockerfile: environment/Dockerfile
+
+tests:
+  - tests/test_outputs.py
